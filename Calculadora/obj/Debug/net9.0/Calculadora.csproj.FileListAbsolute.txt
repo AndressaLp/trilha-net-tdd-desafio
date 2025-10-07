@@ -1,0 +1,14 @@
+C:\Users\andre\Desktop\Programação\Cursos\DIO-c#\desafio8\trilha-net-tdd-desafio\Calculadora\bin\Debug\net9.0\Calculadora.exe
+C:\Users\andre\Desktop\Programação\Cursos\DIO-c#\desafio8\trilha-net-tdd-desafio\Calculadora\bin\Debug\net9.0\Calculadora.deps.json
+C:\Users\andre\Desktop\Programação\Cursos\DIO-c#\desafio8\trilha-net-tdd-desafio\Calculadora\bin\Debug\net9.0\Calculadora.runtimeconfig.json
+C:\Users\andre\Desktop\Programação\Cursos\DIO-c#\desafio8\trilha-net-tdd-desafio\Calculadora\bin\Debug\net9.0\Calculadora.dll
+C:\Users\andre\Desktop\Programação\Cursos\DIO-c#\desafio8\trilha-net-tdd-desafio\Calculadora\bin\Debug\net9.0\Calculadora.pdb
+C:\Users\andre\Desktop\Programação\Cursos\DIO-c#\desafio8\trilha-net-tdd-desafio\Calculadora\obj\Debug\net9.0\Calculadora.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\andre\Desktop\Programação\Cursos\DIO-c#\desafio8\trilha-net-tdd-desafio\Calculadora\obj\Debug\net9.0\Calculadora.AssemblyInfoInputs.cache
+C:\Users\andre\Desktop\Programação\Cursos\DIO-c#\desafio8\trilha-net-tdd-desafio\Calculadora\obj\Debug\net9.0\Calculadora.AssemblyInfo.cs
+C:\Users\andre\Desktop\Programação\Cursos\DIO-c#\desafio8\trilha-net-tdd-desafio\Calculadora\obj\Debug\net9.0\Calculadora.csproj.CoreCompileInputs.cache
+C:\Users\andre\Desktop\Programação\Cursos\DIO-c#\desafio8\trilha-net-tdd-desafio\Calculadora\obj\Debug\net9.0\Calculadora.dll
+C:\Users\andre\Desktop\Programação\Cursos\DIO-c#\desafio8\trilha-net-tdd-desafio\Calculadora\obj\Debug\net9.0\refint\Calculadora.dll
+C:\Users\andre\Desktop\Programação\Cursos\DIO-c#\desafio8\trilha-net-tdd-desafio\Calculadora\obj\Debug\net9.0\Calculadora.pdb
+C:\Users\andre\Desktop\Programação\Cursos\DIO-c#\desafio8\trilha-net-tdd-desafio\Calculadora\obj\Debug\net9.0\Calculadora.genruntimeconfig.cache
+C:\Users\andre\Desktop\Programação\Cursos\DIO-c#\desafio8\trilha-net-tdd-desafio\Calculadora\obj\Debug\net9.0\ref\Calculadora.dll
